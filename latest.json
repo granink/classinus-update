@@ -1,7 +1,7 @@
 {
-  "version": "ota-284-50e5d93",
-  "url": "https://github.com/petitboura/classinus-updates/releases/download/ota-284-50e5d93/bundle.zip",
-  "sha256": "e3ac097869a5f0bf94cbfc09c72db8ec2fffbf109d6372864de983d9441d3431",
+  "version": "ota-285-cf52f5f",
+  "url": "https://github.com/petitboura/classinus-updates/releases/download/ota-285-cf52f5f/bundle.zip",
+  "sha256": "83cedffcc35965983a52b5074feb4f0e087357548be9271dd6b0d29157869d3b",
   "versionNativeMin": 3,
-  "heureBuild": 1796177912000
+  "heureBuild": 1796219668000
 }
