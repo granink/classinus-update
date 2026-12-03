@@ -1,7 +1,7 @@
 {
-  "version": "ota-299-cabecdc",
-  "url": "https://github.com/petitboura/classinus-updates/releases/download/ota-299-cabecdc/bundle.zip",
-  "sha256": "37979fe3b4a342a41efdbe7160ae5b2937646b2b388d9b6b27bd48ed276137a5",
+  "version": "ota-300-d6ff79f",
+  "url": "https://github.com/petitboura/classinus-updates/releases/download/ota-300-d6ff79f/bundle.zip",
+  "sha256": "cf18a1a53f876d0f53656c354931765820a274fddc4d108d1962c690e18cc908",
   "versionNativeMin": 3,
-  "heureBuild": 1796321847000
+  "heureBuild": 1796339705000
 }
