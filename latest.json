@@ -1,7 +1,7 @@
 {
-  "version": "ota-298-ff14173",
-  "url": "https://github.com/petitboura/classinus-updates/releases/download/ota-298-ff14173/bundle.zip",
-  "sha256": "a2db0c2ea35ca4ee2452e1d6039e9d9d277285ae9f3d8e7262ae53300980084e",
+  "version": "ota-299-cabecdc",
+  "url": "https://github.com/petitboura/classinus-updates/releases/download/ota-299-cabecdc/bundle.zip",
+  "sha256": "37979fe3b4a342a41efdbe7160ae5b2937646b2b388d9b6b27bd48ed276137a5",
   "versionNativeMin": 3,
-  "heureBuild": 1796321562000
+  "heureBuild": 1796321847000
 }
